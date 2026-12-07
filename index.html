@@ -3,16 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio Profesional - Joaquin - Ciberseguridad y Soporte TI</title>
+    <title>Portafolio Profesional - Joaquin</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header class="navbar">
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
         <div class="logo">Portafolio</div>
-        <nav class="nav-links">
+        <nav class="nav-links" id="navLinks">
             <a href="#inicio">Inicio</a>
             <a href="#about">Sobre Mí</a>
             <a href="#certifications">Certificaciones</a>
@@ -20,26 +22,32 @@
             <a href="#experiencia">Experiencia</a>
             <a href="#contacto">Contacto</a>
         </nav>
-        <div class="menu-toggle">☰</div>
+        <div class="menu-toggle" id="menuToggle" aria-label="Menú principal">
+            ☰
+        </div>
     </header>
 
+    <!-- Hero Section -->
     <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
         <div class="hero-content">
             <h1>Bienvenido a mi Portafolio</h1>
             <h2>Ingeniería de Soporte TI <br>Ciberseguridad y Automatización</h2>
-            <p>Estudiante de Ingeniería de Soporte TI | Semestre 5/6 | Graduado 2027</p>
+            <p>Estudiante de Ingeniería de Soporte TI | SENATI | Semestre 5/6 | Graduado 2027</p>
             <div class="cta-buttons">
-                <a href="#about" class="btn-primary">Conoce Más</a>
-                <a href="https://github.com" class="btn-secondary" target="_blank">GitHub</a>
-                <a href="https://linkedin.com" class="btn-secondary" target="_blank">LinkedIn</a>
+                <a href="#about" class="btn btn-primary">Conoce Más</a>
+                <a href="https://github.com/joaquin" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/in/joaquin" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
         </div>
+        
+        <!-- Profile Card -->
         <div class="hero-image">
             <div class="profile-card">
                 <div class="profile-image">
-                    <svg width="200" height="200" viewBox="0 0 200 200">
-                        <circle cx="100" cy="100" r="90" fill="#1a1a2e"/>
-                        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#e94560" font-family="Space Grotesk" font-size="50">JC</text>
+                    <svg viewBox="0 0 200 200" aria-labelledby="profileName">
+                        <circle cx="100" cy="100" r="85" fill="#1a1a2e"/>
+                        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#00d4aa" font-family="Space Grotesk" font-size="50" id="profileName">JO</text>
                     </svg>
                 </div>
                 <div class="profile-info">
@@ -50,24 +58,26 @@
         </div>
     </section>
 
+    <!-- About Section -->
     <section class="about" id="about">
         <div class="container">
-            <div class="section-header">
+            <div class="section-title">
                 <h2>Sobre Mí</h2>
                 <p>Mi trayectoria en ciberseguridad y soporte TI</p>
             </div>
+            
             <div class="about-content">
                 <div class="about-text">
-                    <p>Soy un joven de 21 años apasionado por la ciberseguridad y el soporte tecnico. Mi viaje en el mundo TI comenzó en 2023 de forma autodidacta, explorando áreas como ciberseguridad, pentesting, ethical hacking, operaciones SOC y NOC.</p>
+                    <p>Soy un profesional de 21 años apasionado por la ciberseguridad y el soporte tecnico. Mi viaje en el mundo TI comenzó en 2023 de forma autodidacta, explorando áreas como ciberseguridad, pentesting, ethical hacking, operaciones SOC y NOC.</p>
                     
-                    <p>Actualmente soy estudiante de Ingeniería de Soporte TI, curso 5/6 del semestre 2026 y tengo previsto graduarme a fin de 2027. He participado en eventos destacados como KIPUCOM, UNI Hacker y Palomino Hacker, donde he podido poner en práctica mis habilidades en un entorno competitivo y colaborativo.</p>
+                    <p>Actualmente soy estudiante de Ingeniería de Soporte TI en SENATI, curso 5/6 del semestre 2026 y tengo previsto graduarme a fin de 2027. He participado en eventos destacados como KIPUCOM, UNI Hacker y Palomino Hacker, donde he podido poner en práctica mis habilidades en un entorno competitivo y colaborativo.</p>
                     
                     <p>Mi enfoque es integral: combino conocimientos de defensa y ofensiva, desde análisis de seguridad y monitoreo SOC hasta pentesting y respuesta a incidentes. Me encanta automatizar tareas en Linux y trabajar con tecnologías en la nube como Microsoft Azure.</p>
                 </div>
                 
                 <div class="skills-grid">
                     <div class="skill-card">
-                        <h3>Certificaciones Nacionales</h3>
+                        <h3>🇵🇪 Certificaciones Nacionales</h3>
                         <ul>
                             <li>UNI PIT: Ethical Hacking, Pentesting, Evasion</li>
                             <li>Fundamentos Microsoft Azure AI</li>
@@ -78,7 +88,7 @@
                         </ul>
                     </div>
                     <div class="skill-card">
-                        <h3>Certificaciones Internacionales</h3>
+                        <h3>🌐 Certificaciones Internacionales</h3>
                         <ul>
                             <li>Cisco Academy: Analista Junior Ciberseguridad</li>
                             <li>Ethical Hacking y Cybersoc</li>
@@ -89,11 +99,11 @@
                         </ul>
                     </div>
                     <div class="skill-card">
-                        <h3>Habilidades Técnicas</h3>
+                        <h3>🔧 Habilidades Técnicas</h3>
                         <ul>
                             <li>Python, PowerShell, Bash</li>
                             <li>Análisis Digital y Forense</li>
-                            <li>Redes y Segregration</li>
+                            <li>Redes y Segmentación</li>
                             <li>OSINT y Bug Bounty</li>
                             <li>Implementación Servidores Windows</li>
                             <li>SIM/SIEM Ofensiva y Defensiva</li>
@@ -104,12 +114,14 @@
         </div>
     </section>
 
+    <!-- Certifications Section -->
     <section class="certifications" id="certifications">
         <div class="container">
-            <div class="section-header">
+            <div class="section-title">
                 <h2>Certificaciones</h2>
                 <p>Mis credenciales y logros</p>
             </div>
+            
             <div class="certifications-grid">
                 <div class="cert-card">
                     <div class="cert-header">
@@ -171,109 +183,136 @@
         </div>
     </section>
 
-    <section class="projects" id="proyectos">
+    <!-- Projects Section -->
+    <section class="proyectos" id="proyectos">
         <div class="container">
-            <div class="section-header">
+            <div class="section-title">
                 <h2>Proyectos Destacados</h2>
                 <p>Proyectos de ingeniería y ciberseguridad</p>
             </div>
+            
             <div class="projects-grid">
                 <div class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 200 200" aria-hidden="true">
+                            <rect x="20" y="20" width="160" height="160" rx="20" ry="20" fill="#1a1a2e"/>
+                            <line x1="50" y1="80" x2="150" y2="120" stroke="#00d4aa" stroke-width="3"/>
+                            <line x1="150" y1="80" x2="50" y2="120" stroke="#00d4aa" stroke-width="3"/>
+                        </svg>
+                    </div>
                     <div class="project-header">
-                        <span>🖥️</span>
                         <h3>Active Directory Windows Server 2016</h3>
+                        <span class="project-tag red">Windows Server</span>
+                        <span class="project-tag cyan">Active Directory</span>
                     </div>
                     <p>Implementación y configuración de Active Directory en Windows Server 2016. Incluye documentación PDF detallada sobre la estructura organizacional, políticas de grupo y gestión de usuarios.</p>
-                    <div class="project-tech">
-                        <span>Windows Server 2016</span>
-                        <span>Active Directory</span>
-                        <span>PowerShell</span>
-                    </div>
                 </div>
+
                 <div class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 200 200" aria-hidden="true">
+                            <rect x="20" y="20" width="160" height="160" rx="20" ry="20" fill="#1a1a2e"/>
+                            <circle cx="100" cy="100" r="50" fill="none" stroke="#00d4aa" stroke-width="3"/>
+                            <line x1="80" y1="60" x2="120" y2="80" stroke="#00d4aa" stroke-width="2"/>
+                        </svg>
+                    </div>
                     <div class="project-header">
-                        <span>🔐</span>
                         <h3>SOC SIEM Wasuh</h3>
+                        <span class="project-tag cyan">SOC</span>
+                        <span class="project-tag orange">SIEM</span>
                     </div>
                     <p>Sistema de monitoreo de seguridad (SIM/SIEM) enfocado en operaciones ofensivas y defensivas. Incluye logs SSH, análisis de eventos y capacidades de OSINT para detección de incidentes.</p>
-                    <div class="project-tech">
-                        <span>SSH Login</span>
-                        <span>OSINT</span>
-                        <span>SOC/Défensive</span>
-                    </div>
                 </div>
+
                 <div class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 200 200" aria-hidden="true">
+                            <rect x="20" y="20" width="160" height="160" rx="20" ry="20" fill="#1a1a2e"/>
+                            <path d="M50 50 L150 150 M150 50 L50 150" stroke="#ff6b35" stroke-width="3" fill="none"/>
+                        </svg>
+                    </div>
                     <div class="project-header">
-                        <span>🌐</span>
                         <h3>Web Exploitation & Lógica</h3>
+                        <span class="project-tag orange">Web Exploitation</span>
+                        <span class="project-tag red">Lógica</span>
                     </div>
                     <p>Experimentos con explotación de lógica en servidores internos. Trabajo con identificaciones de versiones de software, direcciones IP internas y configuración de programas internos en entornos Windows Server.</p>
-                    <div class="project-tech">
-                        <span>Web Exploitation</span>
-                        <span>Windows Server</span>
-                        <span>Análisis Lógico</span>
-                    </div>
                 </div>
+
                 <div class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 200 200" aria-hidden="true">
+                            <rect x="20" y="20" width="160" height="160" rx="20" ry="20" fill="#1a1a2e"/>
+                            <polygon points="100,20 180,180 20,180" fill="#00d4aa"/>
+                        </svg>
+                    </div>
                     <div class="project-header">
-                        <span>🔍</span>
                         <h3>Bug Bounty OSINT</h3>
+                        <span class="project-tag cyan">OSINT</span>
+                        <span class="project-tag orange">Bug Bounty</span>
                     </div>
                     <p>Investigación OSINT para cacería de recompensas en la web. Técnicas de reconnaissance, fingerprinting de objetivos y recopilación de información pública para identificar vulnerabilidades potenciales.</p>
-                    <div class="project-tech">
-                        <span>OSINT</span>
-                        <span>Bug Bounty</span>
-                        <span>Reconnaissance</span>
-                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="experience" id="experiencia">
+    <!-- Experience Section -->
+    <section class="experiencia" id="experiencia">
         <div class="container">
-            <div class="section-header">
+            <div class="section-title">
                 <h2>Experiencia</h2>
                 <p>Experiencia laboral y práctica</p>
             </div>
+            
             <div class="experience-grid">
                 <div class="exp-card">
-                    <div class="exp-header">
-                        <span>💼</span>
-                        <h3>Pre Profesional Practica de IT N1 y N2</h3>
-                    </div>
-                    <p>Empresa TEAM SUPPORT SERVICES S.A.C (Centro Autorizado CAS)</p>
+                    <div class="exp-icon">💼</div>
+                    <h3>Pre Profesional Practica de IT N1 y N2</h3>
+                    <p class="company">TEAM SUPPORT SERVICES S.A.C (Centro Autorizado CAS)</p>
+                    <p class="role">Pasantía en soporte técnico y operaciones</p>
+                    <p>Experiencia práctica en atención al usuario, configuración de estaciones de trabajo, soporte hardware/software y mantenimiento de redes en entorno empresarial.</p>
                 </div>
+
                 <div class="exp-card">
-                    <div class="exp-header">
-                        <span>🎓</span>
-                        <h3>Experiencia Pràctica CetPro Fe y Alegria</h3>
-                    </div>
-                    <p>Centro de Operaciones de Ti en colegio estatal llamada X. Instalación y configuración de un Area de Aula de Computacion colegio: Computadoras + Cableados de Electricidad y Cableado de Ethernet e Configurar Tablet.</p>
+                    <div class="exp-icon">🎓</div>
+                    <h3>Experiencia Pràctica CetPro Fe y Alegria</h3>
+                    <p class="company">Colegio estatal X - Centro de Operaciones de Ti</p>
+                    <p class="role">Instalación y configuración de aula computacional</p>
+                    <p>Instalación y configuración de un Area de Aula de Computacion colegio: Computadoras + Cableados de Electricidad y Cableado de Ethernet e Configurar Tablet. Montaje de red local y soporte técnico en entorno educativo.</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Contact Section -->
     <section class="contacto" id="contacto">
         <div class="container">
-            <div class="section-header">
+            <div class="section-title">
                 <h2>Contacto</h2>
                 <p>Conectemos</p>
             </div>
+            
             <div class="contact-info">
                 <div class="contact-card">
                     <h3>📧 Email</h3>
-                    <p>joaquin@portfolio.example</p>
+                    <p>joaquin.ti@portfolio.example</p>
                 </div>
+
                 <div class="contact-card">
                     <h3>💼 LinkedIn</h3>
-                    <a href="https://linkedin.com/in/joaquin" target="_blank">linkedin.com/in/joaquin</a>
+                    <a href="https://linkedin.com/in/joaquin" target="_blank" rel="noopener noreferrer">
+                        linkedin.com/in/joaquin
+                    </a>
                 </div>
+
                 <div class="contact-card">
                     <h3>🐙 GitHub</h3>
-                    <a href="https://github.com/joaquin" target="_blank">github.com/joaquin</a>
+                    <a href="https://github.com/joaquin" target="_blank" rel="noopener noreferrer">
+                        github.com/joaquin
+                    </a>
                 </div>
+
                 <div class="contact-card">
                     <h3>📍 Ubicación</h3>
                     <p>Lima, Perú</p>
@@ -282,14 +321,15 @@
         </div>
     </section>
 
+    <!-- Footer -->
     <footer>
         <div class="footer-content">
             <div class="footer-logo">Portafolio</div>
-            <p>2024 Joaquin - Ingeniería de Soporte TI</p>
-            <div class="social-links">
-                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">💼</a>
-                <a href="https://github.com" target="_blank" aria-label="GitHub">🐙</a>
-                <a href="https://twitter.com" target="_blank" aria-label="Twitter">🐦</a>
+            <p>2024 Joaquin - Ingeniería de Soporte TI SENATI</p>
+            <div class="footer-links">
+                <a href="https://linkedin.com/in/joaquin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">💼</a>
+                <a href="https://github.com/joaquin" target="_blank" rel="noopener noreferrer" aria-label="GitHub">🐙</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">🐦</a>
             </div>
         </div>
         <p class="footer-legal">Todos los derechos reservados. Portfolio creado con HTML, CSS y JavaScript puro.</p>
